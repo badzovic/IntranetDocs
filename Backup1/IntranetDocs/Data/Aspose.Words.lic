@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<License>
+  <Data>
+    <LicensedTo>Sarajevo International Airport</LicensedTo>
+    <LicenseType>Developer Small Business</LicenseType>
+    <LicenseNote>Limited to 2 developers.</LicenseNote>
+    <OrderID>111021072942</OrderID>
+    <OEM>This is not a non-redistributable license</OEM>
+    <Products>
+      <Product>Aspose.Words for .NET</Product>
+    </Products>
+    <EditionType>Enterprise</EditionType>
+    <SerialNumber>a193aae9-80f7-4a82-b464-83863c8d76c9</SerialNumber>
+    <SubscriptionExpiry>20121104</SubscriptionExpiry>
+    <LicenseVersion>2.2</LicenseVersion>
+  </Data>
+  <Signature>HpKVrorEgQ/gjsBmHsUkGDxnNF9i5abdliM9xDKFwWpqz1pzeU/rSIutqtdGqSs3pXP159bUUJ1hd9ZjFkWYRU/6BjdpuY48JEmrz2gZoRZpQd/zFyTvC0OF8+yucdb2HAVYi26891ctOgIIRagFcow4GpGBdMNhZvixlPRlMb0=</Signature>
+</License>

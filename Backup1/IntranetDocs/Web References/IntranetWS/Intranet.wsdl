@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://www.intranet.sia:8080/IntranetWS" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://www.intranet.sia:8080/IntranetWS" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://www.intranet.sia:8080/IntranetWS">
+      <s:element name="HelloWorld">
+        <s:complexType />
+      </s:element>
+      <s:element name="HelloWorldResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HelloWorldResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getNextDocumentRB">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="vrsta_dokumenta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="organizaciona_jedinica" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="getNextDocumentRBResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="getNextDocumentRBResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateDocument">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="rbroj" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="vrsta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="predmet" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="autor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="od" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fajl" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateDocumentResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CreateDocumentResult" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateDocument2">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="rbroj" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="vrsta" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="predmet" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="autor" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="od" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fajl" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="potpis" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="NasAktBroj" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="VasAktBroj" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="primaoci" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="klasifikacija" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CreateDocument2Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="CreateDocument2Result" type="s:long" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="testIsLoggedIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="cookie" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="testIsLoggedInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="testIsLoggedInResult" type="s:boolean" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="isLoggedIn">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="cookie" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="JMBG" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Ime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Prezime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Izdavac" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SifRM" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="grupaSifra" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="klasaSifra" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Funkcija" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FunkcijaEng" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="isLoggedInResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="isLoggedInResult" type="s:boolean" />
+            <s:element minOccurs="0" maxOccurs="1" name="JMBG" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ID" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Ime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Prezime" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Izdavac" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="SifRM" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="grupaSifra" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="klasaSifra" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Funkcija" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="FunkcijaEng" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Convert_1250_UTF">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Convert_1250_UTFResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Convert_1250_UTFResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Convert_UTF8_1250">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="data" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="Convert_UTF8_1250Response">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Convert_UTF8_1250Result" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="HelloWorldSoapIn">
+    <wsdl:part name="parameters" element="tns:HelloWorld" />
+  </wsdl:message>
+  <wsdl:message name="HelloWorldSoapOut">
+    <wsdl:part name="parameters" element="tns:HelloWorldResponse" />
+  </wsdl:message>
+  <wsdl:message name="getNextDocumentRBSoapIn">
+    <wsdl:part name="parameters" element="tns:getNextDocumentRB" />
+  </wsdl:message>
+  <wsdl:message name="getNextDocumentRBSoapOut">
+    <wsdl:part name="parameters" element="tns:getNextDocumentRBResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreateDocumentSoapIn">
+    <wsdl:part name="parameters" element="tns:CreateDocument" />
+  </wsdl:message>
+  <wsdl:message name="CreateDocumentSoapOut">
+    <wsdl:part name="parameters" element="tns:CreateDocumentResponse" />
+  </wsdl:message>
+  <wsdl:message name="CreateDocument2SoapIn">
+    <wsdl:part name="parameters" element="tns:CreateDocument2" />
+  </wsdl:message>
+  <wsdl:message name="CreateDocument2SoapOut">
+    <wsdl:part name="parameters" element="tns:CreateDocument2Response" />
+  </wsdl:message>
+  <wsdl:message name="testIsLoggedInSoapIn">
+    <wsdl:part name="parameters" element="tns:testIsLoggedIn" />
+  </wsdl:message>
+  <wsdl:message name="testIsLoggedInSoapOut">
+    <wsdl:part name="parameters" element="tns:testIsLoggedInResponse" />
+  </wsdl:message>
+  <wsdl:message name="isLoggedInSoapIn">
+    <wsdl:part name="parameters" element="tns:isLoggedIn" />
+  </wsdl:message>
+  <wsdl:message name="isLoggedInSoapOut">
+    <wsdl:part name="parameters" element="tns:isLoggedInResponse" />
+  </wsdl:message>
+  <wsdl:message name="Convert_1250_UTFSoapIn">
+    <wsdl:part name="parameters" element="tns:Convert_1250_UTF" />
+  </wsdl:message>
+  <wsdl:message name="Convert_1250_UTFSoapOut">
+    <wsdl:part name="parameters" element="tns:Convert_1250_UTFResponse" />
+  </wsdl:message>
+  <wsdl:message name="Convert_UTF8_1250SoapIn">
+    <wsdl:part name="parameters" element="tns:Convert_UTF8_1250" />
+  </wsdl:message>
+  <wsdl:message name="Convert_UTF8_1250SoapOut">
+    <wsdl:part name="parameters" element="tns:Convert_UTF8_1250Response" />
+  </wsdl:message>
+  <wsdl:portType name="IntranetServiceSoap">
+    <wsdl:operation name="HelloWorld">
+      <wsdl:input message="tns:HelloWorldSoapIn" />
+      <wsdl:output message="tns:HelloWorldSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="getNextDocumentRB">
+      <wsdl:input message="tns:getNextDocumentRBSoapIn" />
+      <wsdl:output message="tns:getNextDocumentRBSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateDocument">
+      <wsdl:input message="tns:CreateDocumentSoapIn" />
+      <wsdl:output message="tns:CreateDocumentSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CreateDocument2">
+      <wsdl:input message="tns:CreateDocument2SoapIn" />
+      <wsdl:output message="tns:CreateDocument2SoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="testIsLoggedIn">
+      <wsdl:input message="tns:testIsLoggedInSoapIn" />
+      <wsdl:output message="tns:testIsLoggedInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="isLoggedIn">
+      <wsdl:input message="tns:isLoggedInSoapIn" />
+      <wsdl:output message="tns:isLoggedInSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Convert_1250_UTF">
+      <wsdl:input message="tns:Convert_1250_UTFSoapIn" />
+      <wsdl:output message="tns:Convert_1250_UTFSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="Convert_UTF8_1250">
+      <wsdl:input message="tns:Convert_UTF8_1250SoapIn" />
+      <wsdl:output message="tns:Convert_UTF8_1250SoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="IntranetServiceSoap" type="tns:IntranetServiceSoap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getNextDocumentRB">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/getNextDocumentRB" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateDocument">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/CreateDocument" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateDocument2">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/CreateDocument2" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testIsLoggedIn">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/testIsLoggedIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="isLoggedIn">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/isLoggedIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Convert_1250_UTF">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/Convert_1250_UTF" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Convert_UTF8_1250">
+      <soap:operation soapAction="http://www.intranet.sia:8080/IntranetWS/Convert_UTF8_1250" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="IntranetServiceSoap12" type="tns:IntranetServiceSoap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getNextDocumentRB">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/getNextDocumentRB" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateDocument">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/CreateDocument" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CreateDocument2">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/CreateDocument2" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="testIsLoggedIn">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/testIsLoggedIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="isLoggedIn">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/isLoggedIn" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Convert_1250_UTF">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/Convert_1250_UTF" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="Convert_UTF8_1250">
+      <soap12:operation soapAction="http://www.intranet.sia:8080/IntranetWS/Convert_UTF8_1250" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="IntranetService">
+    <wsdl:port name="IntranetServiceSoap" binding="tns:IntranetServiceSoap">
+      <soap:address location="http://www.intranet.sia:8080/IntranetWS/Intranet.asmx" />
+    </wsdl:port>
+    <wsdl:port name="IntranetServiceSoap12" binding="tns:IntranetServiceSoap12">
+      <soap12:address location="http://www.intranet.sia:8080/IntranetWS/Intranet.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

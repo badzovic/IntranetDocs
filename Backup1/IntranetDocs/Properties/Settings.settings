@@ -1,0 +1,12 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="IntranetDocs.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="IntranetDocs_IntranetWS_IntranetService" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://www.intranet.sia:8080/IntranetWS/Intranet.asmx</Value>
+    </Setting>
+    <Setting Name="IntranetDocs_SIALDap_User" Type="(Web Service URL)" Scope="Application">
+      <Value Profile="(Default)">http://www.intranet.sia:8080/SIALdap/User.asmx</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>
